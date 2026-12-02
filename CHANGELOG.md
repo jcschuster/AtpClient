@@ -8,6 +8,15 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.8.5] - 2026-12-02
+
+### Changed
+
+- The shipped SystemOnTPTP snapshot is that of 2026-11-30: E and E-SAT are
+  3.5.14 (were 3.5.1), ECNF and EGround are renamed E-CNF and E-Ground — so
+  `"ECNF"` and `"EGround"` are now `{:error, {:unknown_system, name}}` — and
+  the axiom selector E-Select is new.
+
 ## [0.8.4] - 2026-11-19
 
 ### Added
@@ -1048,7 +1057,8 @@ only needed if you:
 Prior versions are not retroactively documented here. See git history for
 changes before 0.2.0.
 
-[Unreleased]: https://github.com/jcschuster/AtpClient/compare/v0.8.4...HEAD
+[Unreleased]: https://github.com/jcschuster/AtpClient/compare/v0.8.5...HEAD
+[0.8.5]: https://github.com/jcschuster/AtpClient/compare/v0.8.4...v0.8.5
 [0.8.4]: https://github.com/jcschuster/AtpClient/compare/v0.8.3...v0.8.4
 [0.8.3]: https://github.com/jcschuster/AtpClient/compare/v0.8.2...v0.8.3
 [0.8.2]: https://github.com/jcschuster/AtpClient/compare/v0.8.1...v0.8.2

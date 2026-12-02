@@ -270,7 +270,7 @@ defmodule AtpClient.SystemOnTptp do
   end
 
   @doc """
-  Runs a problem tool — a converter such as ECNF or Monotonox-2FOF, an axiom
+  Runs a problem tool — a converter such as E-CNF or Monotonox-2FOF, an axiom
   selector such as Prophet, a checker such as BNFParser — on `input` through
   SystemB4TPTP (`SubmitButton=ProcessProblem`).
 
@@ -279,7 +279,7 @@ defmodule AtpClient.SystemOnTptp do
   :system_b4_tptp}}` without a round-trip. A converter's reply is a `Success`
   status with a `ListOf…` block, read by `AtpClient.Result.formulae/1`:
 
-      {:ok, result} = AtpClient.SystemOnTptp.process_problem(problem, "ECNF")
+      {:ok, result} = AtpClient.SystemOnTptp.process_problem(problem, "E-CNF")
       {:ok, clauses, _diagnostics} = AtpClient.Result.formulae(result)
 
   ## Options

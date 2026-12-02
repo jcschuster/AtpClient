@@ -114,9 +114,9 @@ defmodule AtpClient.SystemOnTptpLiveTest do
       refute Map.has_key?(raw.details, :tstp)
     end
 
-    test "ECNF through process_problem/3, GDV through AtpClient.verify/2" do
+    test "E-CNF through process_problem/3, GDV through AtpClient.verify/2" do
       assert {:ok, cnf} =
-               AtpClient.SystemOnTptp.process_problem(@socrates, "ECNF", time_limit_sec: 10)
+               AtpClient.SystemOnTptp.process_problem(@socrates, "E-CNF", time_limit_sec: 10)
 
       assert cnf.status == :success
       assert {:ok, %Tptp.File{statements: [_ | _]}, _} = AtpClient.Result.formulae(cnf)
