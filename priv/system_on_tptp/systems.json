@@ -1,6 +1,6 @@
 {
   "count": 177,
-  "generated_at": "2026-11-30T13:31:42Z",
+  "generated_at": "2026-12-04T04:11:37Z",
   "source": "https://tptp.org/cgi-bin/SystemOnTPTPFormReply",
   "systems": [
     {
@@ -897,7 +897,7 @@
         "Satisfiable": "SZS status Satisfiable"
       },
       "spcs": [
-        "TH0_NAR",
+        "TH0_NAR_NDT",
         "TF0",
         "FOF",
         "CNF"
@@ -946,7 +946,7 @@
         "Satisfiable": "SZS status Satisfiable"
       },
       "spcs": [
-        "TH0_NAR",
+        "TH0_NAR_NDT",
         "TF0",
         "FOF",
         "CNF"
@@ -980,7 +980,7 @@
         "Success": "SZS status Success"
       },
       "spcs": [
-        "TH0_NAR",
+        "TH0_NAR_NDT",
         "TF0",
         "FOF",
         "CNF"
@@ -1173,9 +1173,9 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "DH1_NAR",
-        "DH0_NAR",
-        "TH1_NAR",
+        "DH1_NAR_NDT",
+        "DH0_NAR_NDT",
+        "TH1_NAR_NDT",
         "TH0_NAR"
       ],
       "statistic": null,
@@ -1265,11 +1265,11 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "DH1_NAR",
-        "DH0_NAR",
-        "NH1_NAR",
-        "NH0_NAR",
-        "TH1_NAR",
+        "DH1_NAR_NDT",
+        "DH0_NAR_NDT",
+        "NH1_NAR_NDT",
+        "NH0_NAR_NDT",
+        "TH1_NAR_NDT",
         "TH0_NAR"
       ],
       "statistic": null,
@@ -1312,10 +1312,10 @@
         "Theorem": "SZS status Theorem"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TF1_NAR",
-        "TF0_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TF1_NAR_NDT",
+        "TF0_NAR_NDT",
         "FOF"
       ],
       "statistic": null,
@@ -1363,11 +1363,11 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH0_NAR",
+        "TH0_NAR_NDT",
         "TH0_PRP",
-        "TX0_NAR",
+        "TX0_NAR_NDT",
         "TX0_PRP",
-        "TF0_NAR",
+        "TF0_NAR_NDT",
         "TF0_PRP",
         "FOF",
         "CNF"
@@ -1529,7 +1529,7 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TF0_NAR",
+        "TF0_NAR_NDT",
         "FOF",
         "CNF"
       ],
@@ -2268,7 +2268,7 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH1_NAR",
+        "TH1_NAR_NDT",
         "TH0_NAR"
       ],
       "statistic": null,
@@ -2705,7 +2705,7 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TF0_NAR",
+        "TF0_NAR_NDT",
         "FOF",
         "CNF"
       ],
@@ -3362,7 +3362,7 @@
       "version": "2.2"
     },
     {
-      "command": "run_leoII %d %s",
+      "command": "run_leoII %s %d THM",
       "dataforms": {
         "CNFRefutation": "SZS output start CNFRefutation"
       },
@@ -3398,7 +3398,7 @@
         "Unsatisfiable": "SZS status Unsatisfiable for"
       },
       "spcs": [
-        "TH0_NAR",
+        "TH0_NAR_NDT",
         "FOF",
         "CNF"
       ],
@@ -4015,7 +4015,7 @@
         "Success": ": monotone"
       },
       "spcs": [
-        "TF0_NAR",
+        "TF0_NAR_NDT",
         "FOF",
         "CNF"
       ],
@@ -4092,7 +4092,7 @@
         "Success": "SZS status Success"
       },
       "spcs": [
-        "TF0_NAR"
+        "TF0_NAR_NDT"
       ],
       "statistic": null,
       "transform": "none",
@@ -6306,7 +6306,7 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TF0_NAR",
+        "TF0_NAR_NDT",
         "FOF",
         "CNF"
       ],
@@ -6398,11 +6398,11 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TX1_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TX1_NAR_NDT",
         "TX0",
-        "TF1_NAR",
+        "TF1_NAR_NDT",
         "TF0",
         "FOF",
         "CNF"
@@ -6450,9 +6450,9 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TF1_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TF1_NAR_NDT",
         "TX0",
         "TF0",
         "FOF",
@@ -6502,11 +6502,11 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TX1_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TX1_NAR_NDT",
         "TX0",
-        "TF1_NAR",
+        "TF1_NAR_NDT",
         "TF0",
         "FOF",
         "CNF"
@@ -6545,9 +6545,9 @@
         "Success": "SZS status Success"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TF1_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TF1_NAR_NDT",
         "TX0",
         "TF0",
         "FOF",
@@ -6651,11 +6651,11 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TX1_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TX1_NAR_NDT",
         "TX0",
-        "TF1_NAR",
+        "TF1_NAR_NDT",
         "TF0",
         "FOF",
         "CNF"
@@ -7144,11 +7144,11 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TH1_NAR",
-        "TH0_NAR",
-        "TX0_NAR",
-        "TF1_NAR",
-        "TF0_NAR",
+        "TH1_NAR_NDT",
+        "TH0_NAR_NDT",
+        "TX0_NAR_NDT",
+        "TF1_NAR_NDT",
+        "TF0_NAR_NDT",
         "FOF",
         "CNF"
       ],
