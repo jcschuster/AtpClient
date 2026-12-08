@@ -15,9 +15,11 @@ defmodule AtpClient.SystemOnTptpLiveTest do
   @moduletag :sotptp_live
 
   # The `E` prover has been on SotP for years and its identifier is stable
-  # across releases (up to the version suffix). We pin a specific version
-  # to keep the test deterministic — bump when tptp.org rolls a new one.
-  @system "E---3.5.1"
+  # across releases (up to the version suffix). We would pin a specific
+  # version to keep the test deterministic if SystemOnTPTP would archive
+  # them, scheduled tests fail if this isn't updated frequently, so we will
+  # default to the latest.
+  @system "E"
 
   # Trivial FOF problem that E can discharge in tens of milliseconds.
   # Kept as a module attribute so the tests are cheap and don't strain
