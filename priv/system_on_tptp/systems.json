@@ -1,6 +1,6 @@
 {
   "count": 177,
-  "generated_at": "2026-12-06T11:49:04Z",
+  "generated_at": "2026-12-18T09:29:55Z",
   "source": "https://tptp.org/cgi-bin/SystemOnTPTPFormReply",
   "systems": [
     {
@@ -2115,12 +2115,12 @@
       "version": "0.0"
     },
     {
-      "command": "gkc %s",
+      "command": "gkc -tptp %s",
       "dataforms": {
         "CNFRefutation": "SZS output start CNFRefutation"
       },
       "format": "tptp:raw",
-      "id": "GKC---0.8",
+      "id": "GKC---2.0.0",
       "interfaces": [
         "system_on_tptp"
       ],
@@ -2154,7 +2154,7 @@
       "statistic": null,
       "transform": "none",
       "url": "https://github.com/tammet/gkc",
-      "version": "0.8"
+      "version": "2.0.0"
     },
     {
       "command": "goeland -dmt -osctptp -silent -no_id %s",
