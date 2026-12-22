@@ -1,6 +1,6 @@
 {
   "count": 177,
-  "generated_at": "2026-12-18T09:29:55Z",
+  "generated_at": "2026-12-22T10:06:28Z",
   "source": "https://tptp.org/cgi-bin/SystemOnTPTPFormReply",
   "systems": [
     {
@@ -3367,7 +3367,7 @@
         "CNFRefutation": "SZS output start CNFRefutation"
       },
       "format": "tptp:raw",
-      "id": "LEO-II---2.3.3",
+      "id": "LEO-II---2.3.7",
       "interfaces": [
         "system_on_tptp"
       ],
@@ -3405,7 +3405,7 @@
       "statistic": null,
       "transform": "none",
       "url": "http://www.leoprover.org",
-      "version": "2.3.3"
+      "version": "2.3.7"
     },
     {
       "command": "run_Leo-III %s %d THM",
