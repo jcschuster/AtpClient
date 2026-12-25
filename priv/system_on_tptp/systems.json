@@ -1,6 +1,6 @@
 {
-  "count": 177,
-  "generated_at": "2026-12-22T10:06:28Z",
+  "count": 178,
+  "generated_at": "2026-12-25T10:24:53Z",
   "source": "https://tptp.org/cgi-bin/SystemOnTPTPFormReply",
   "systems": [
     {
@@ -2533,7 +2533,7 @@
       "version": "0.0"
     },
     {
-      "command": "run_iprover %d %s THM",
+      "command": "run_iProver %s %d THM",
       "dataforms": {
         "CNFRefutation": "SZS output start CNFRefutation",
         "Model": "SZS output start Model",
@@ -2622,7 +2622,7 @@
       "version": "0.85"
     },
     {
-      "command": "run_iprover %d %s SAT",
+      "command": "run_iProver %s %d SAT",
       "dataforms": {
         "CNFRefutation": "SZS output start CNFRefutation",
         "Model": "SZS output start Model",
@@ -5718,7 +5718,7 @@
       "version": "3.9"
     },
     {
-      "command": "SPASS-SCL-FOL -t %d %s",
+      "command": "run_SPASS-SCL %s %d",
       "dataforms": {
         "Proof": "SZS output start Proof",
         "Saturation": "SZS output start Saturation"
@@ -6400,9 +6400,9 @@
       "spcs": [
         "TH1_NAR_NDT",
         "TH0_NAR_NDT",
-        "TX1_NAR_NDT",
+        "TX1_NAR",
         "TX0",
-        "TF1_NAR_NDT",
+        "TF1_NAR",
         "TF0",
         "FOF",
         "CNF"
@@ -6898,7 +6898,7 @@
       "version": "0.85"
     },
     {
-      "command": "run_z3 -proof -model -t:%d -file:%s",
+      "command": "run_z3 %s %d",
       "dataforms": {
         "Model": "SZS output start Model",
         "Proof": "SZS output start Proof"
@@ -6942,6 +6942,52 @@
       "transform": "none",
       "url": "https://github.com/Z3Prover/z3",
       "version": "4.17.0.0"
+    },
+    {
+      "command": "run_Z3 %s %d",
+      "dataforms": {
+        "Model": "SZS output start Model",
+        "Proof": "SZS output start Proof"
+      },
+      "format": "tptp",
+      "id": "Z3---5.5.0",
+      "interfaces": [
+        "system_on_tptp"
+      ],
+      "listings": [
+        "sscpa"
+      ],
+      "name": "Z3",
+      "note": "Prover and model finder",
+      "people": [
+        "Leonardo de Moura",
+        "Nikolaj Bjorner"
+      ],
+      "raw": {
+        "dataforms": {},
+        "end_soln": {
+          "Model": "SZS output end Model",
+          "Proof": "SZS output end Proof"
+        },
+        "gave_up": {},
+        "solved": {},
+        "status": []
+      },
+      "solved": {
+        "CounterSatisfiable": "SZS status CounterSatisfiable",
+        "Satisfiable": "SZS status Satisfiable",
+        "Theorem": "SZS status Theorem",
+        "Unsatisfiable": "SZS status Unsatisfiable"
+      },
+      "spcs": [
+        "TF0",
+        "FOF",
+        "CNF"
+      ],
+      "statistic": null,
+      "transform": "none",
+      "url": "https://github.com/Z3Prover/z3",
+      "version": "5.5.0"
     },
     {
       "command": "run_zenon %s %d",
