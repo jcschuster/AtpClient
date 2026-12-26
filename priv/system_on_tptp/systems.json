@@ -1,6 +1,6 @@
 {
   "count": 178,
-  "generated_at": "2026-12-25T10:24:53Z",
+  "generated_at": "2026-12-26T09:51:20Z",
   "source": "https://tptp.org/cgi-bin/SystemOnTPTPFormReply",
   "systems": [
     {
@@ -2662,7 +2662,7 @@
         "Unsatisfiable": "SZS status Unsatisfiable"
       },
       "spcs": [
-        "TF0",
+        "TF0_NDT",
         "FOF",
         "CNF"
       ],
